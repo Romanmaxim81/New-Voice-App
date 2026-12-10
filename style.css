@@ -1,0 +1,176 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101827;
+    color: white;
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Noto Sans KR", sans-serif;
+}
+
+.app {
+    width: 100%;
+    max-width: 520px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+header {
+    text-align: center;
+    padding: 25px 0;
+}
+
+.logo {
+    color: #55c5ff;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: 25px;
+    margin: 20px 0 8px;
+}
+
+header p {
+    color: #9eabc0;
+    font-size: 14px;
+}
+
+.voice-section {
+    text-align: center;
+    background: #1c293b;
+    border-radius: 24px;
+    padding: 35px 20px;
+    margin-top: 15px;
+}
+
+.status {
+    color: #55c5ff;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.mic-button {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 5px solid #55c5ff;
+    background: #263f5c;
+    color: white;
+    font-size: 48px;
+    cursor: pointer;
+    box-shadow: 0 0 30px #318dcc55;
+    transition: 0.2s;
+}
+
+.mic-button.recording {
+    background: #e74c3c;
+    border-color: #ff8b7e;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+.mic-guide {
+    color: #b5c1d1;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+.transcript {
+    background: #101827;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+    min-height: 50px;
+    color: #d7e8ff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.result-section {
+    margin-top: 30px;
+}
+
+.result-section h2 {
+    font-size: 18px;
+}
+
+.place-card {
+    background: #1c293b;
+    border-radius: 15px;
+    padding: 17px;
+    margin: 12px 0;
+}
+
+.place-card h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.place-card p {
+    font-size: 12px;
+    color: #aab8ca;
+    line-height: 1.5;
+}
+
+.place-card button {
+    width: 100%;
+    padding: 13px;
+    border: 0;
+    border-radius: 10px;
+    background: #1688ee;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.empty {
+    color: #8795a9;
+    font-size: 13px;
+}
+
+.manual-search {
+    display: flex;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.manual-search input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 0;
+    border-radius: 10px;
+    background: #263448;
+    color: white;
+    font-size: 14px;
+}
+
+.manual-search button {
+    border: 0;
+    border-radius: 10px;
+    padding: 0 18px;
+    background: #55c5ff;
+    color: #101827;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 11px;
+    margin-top: 40px;
+}
